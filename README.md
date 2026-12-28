@@ -2,6 +2,8 @@
 
 Geon F1-8X v2 inspired NKL (nav-key-less) keyboard.
 
+Typing angle: 9°
+
 [Rubicō99 PCB](https://github.com/henryk-zaborowski/Rubico99-PCB)
 
 ![Rubico99](images/Rubico99-FWKL.PNG)
